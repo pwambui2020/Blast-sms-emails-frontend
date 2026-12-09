@@ -1,25 +1,30 @@
+import SmsOutlinedIcon from "@mui/icons-material/SmsOutlined";
+import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
+import UploadFileOutlinedIcon from "@mui/icons-material/UploadFileOutlined";
+import CampaignOutlinedIcon from "@mui/icons-material/CampaignOutlined";
+
 export default function FeaturesSection() {
   const features = [
     {
-      icon: "💬",
+      icon: <SmsOutlinedIcon />,
       title: "Bulk SMS",
       description:
         "Reach your customers quickly by sending SMS messages to large recipient lists.",
     },
     {
-      icon: "✉️",
+      icon: <EmailOutlinedIcon />,
       title: "Bulk Email",
       description:
         "Create and send email campaigns to connect with your audience.",
     },
     {
-      icon: "📁",
+      icon: <UploadFileOutlinedIcon />,
       title: "CSV Uploads",
       description:
         "Import your contacts easily by uploading recipient lists in CSV format.",
     },
     {
-      icon: "📊",
+      icon: <CampaignOutlinedIcon />,
       title: "Campaign Management",
       description:
         "Organise your campaigns and keep track of their sending progress and status.",
