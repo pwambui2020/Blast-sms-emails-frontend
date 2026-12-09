@@ -7,6 +7,7 @@ import { LandingNavbar } from "@/components/landing/LandingNavbar";
 import Sidebar from "@/components/layout/Sidebar";
 import Topbar from "@/components/layout/Topbar";
 import HowItWorksSection from "@/components/landing/HowItWorksSection";
+import AboutSection from "@/components/landing/AboutSection";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
         <HeroSection />
         <FeaturesSection />
         <HowItWorksSection />
+        <AboutSection />
         <Topbar />
 
         <section className="dashboard-content">
