@@ -8,6 +8,7 @@ import Sidebar from "@/components/layout/Sidebar";
 import Topbar from "@/components/layout/Topbar";
 import HowItWorksSection from "@/components/landing/HowItWorksSection";
 import AboutSection from "@/components/landing/AboutSection";
+import FooterSection from "@/components/landing/FooterSection";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
         <FeaturesSection />
         <HowItWorksSection />
         <AboutSection />
+        <FooterSection />
         <Topbar />
 
         <section className="dashboard-content">
